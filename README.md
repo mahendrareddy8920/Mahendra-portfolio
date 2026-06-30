@@ -1,4 +1,3 @@
-# Portfolio
 # Mahendra Reddy Bhavanam - Portfolio
 
 Welcome to my personal portfolio website.
